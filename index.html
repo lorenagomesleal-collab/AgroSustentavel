@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSustentável | O Futuro da Terra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Agro<span>Sustentável</span></div>
+        
+        <!-- Botão do Menu Hambúrguer -->
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="nav-menu" id="nav-menu">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#praticas" class="nav-link">Práticas</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <button id="theme-toggle" class="btn-theme">Alternar Tema</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Cultivando um amanhã mais verde</h1>
+            <p>Soluções agrícolas que respeitam a natureza e alimentam o mundo.</p>
+            <a href="#praticas" class="btn-primary">Conhecer Práticas</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <h2>Quem Somos</h2>
+        <p>Promovemos técnicas agrícolas que alinham produtividade e preservação ambiental, garantindo a saúde do solo e dos ecossistemas.</p>
+    </section>
+
+    <section id="praticas" class="section cards-container">
+        <h2>Nossas Práticas</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Rotação de Culturas</h3>
+                <p>Preserva os nutrientes do solo e reduz pragas naturalmente.</p>
+            </div>
+            <div class="card">
+                <h3>Energia Solar</h3>
+                <p>Uso de fontes limpas para mover sistemas de irrigação.</p>
+            </div>
+            <div class="card">
+                <h3>Gestão de Água</h3>
+                <p>Sistemas inteligentes de gotejamento contra o desperdício.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+        <h2>Fale Conosco</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Seu Nome" required>
+            <input type="email" id="email" placeholder="Seu E-mail" required>
+            <textarea id="message" placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn-submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroSustentável. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
